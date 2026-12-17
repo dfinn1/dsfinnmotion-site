@@ -38,6 +38,8 @@ function apply(binds, scope) { for (var i = 0; i < binds.length; i++) { var b = 
 function mount(host, page) {
   var def = PAGES[page.page] || PAGES.main, html = def.html.replace(/(src|poster)="\/_blob\/([0-9a-f]{32})"/g, function (m, a, id) { return a + '="' + asset(id) + '"' + (a === 'src' ? ' data-blob="' + id + '"' : ''); });
   var t = document.createElement('template'); t.innerHTML = html; var frag = t.content;
+  // stills that orbit on the Index are shown small: ask Readymag's image host for a small copy
+  [].forEach.call(frag.querySelectorAll('a[data-still] img'), function (im) { var u = im.getAttribute('src') || ''; if (u.indexOf('rmcdn') > 0) im.setAttribute('src', u.replace(/\?w=(\d+)/, function (m, w) { return '?w=' + Math.min(+w, 480); })); });
   [].forEach.call(frag.querySelectorAll('a[data-go]'), function (a) { a.setAttribute('href', page.base + GO[a.getAttribute('data-go')] + '/'); });
   var binds = [], fors = [], evs = [], refs = [], Comp = def.make(DCLogic), inst = new Comp(), vals;
   compile(frag, binds, fors, evs, refs);
