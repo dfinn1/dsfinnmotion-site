@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bio and contact</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0a0a0a}
+a{color:#fafaf7;text-decoration:none}a:hover{color:#ff4a1c}
+.fs{font-family:'Inter Tight',system-ui,sans-serif}.fm{font-family:'Inter Tight',system-ui,sans-serif}
+.cell{padding:10px 16px;white-space:nowrap}
+.k{font-family:'Inter Tight',system-ui,sans-serif;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#9a9a94}
+.c{display:flex;align-items:baseline;gap:16px;padding:9px 0;border-bottom:1px solid rgba(250,250,247,.22);font-weight:500;font-size:16px;letter-spacing:-0.005em}
+</style>
+</helmet>
+<div ref="{{ setRoot }}" onPointerMove="{{ move }}" style="position: relative; min-height: 100vh; box-sizing: border-box; padding: 24px 32px 28px; display: flex; flex-direction: column; gap: 32px; background-color: #0a0a0a; color: #fafaf7; font-family: 'Inter Tight', system-ui, sans-serif">
+<canvas ref="{{ setBg }}" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block"></canvas>
+<video ref="{{ setVid }}" src="/_blob/b2c3bdd88cdc305b94d6f76c5d45673d" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 2px; height: 2px; opacity: 0; pointer-events: none"></video>
+<img ref="{{ setPic }}" src="/_blob/d28990a1856cf38199880a344326d8b5" alt="" style="position: absolute; left: 0; top: 0; width: 2px; height: 2px; opacity: 0; pointer-events: none">
+<header style="position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; font-family: 'Inter Tight', system-ui, sans-serif; font-size: 12px; letter-spacing: .02em" data-plate>
+<div class="cell" style="display: flex; align-items: center"><img src="/_blob/57e15c6c5aec24f79fdb47759606894e" alt="FINN" style="height: 16px; width: auto; display: block"></div>
+
+
+
+
+<nav style="display: flex; flex-wrap: wrap">
+<a class="cell" href="Main.dc.html">Index</a>
+<a class="cell" href="Work.dc.html">Work</a>
+<a class="cell" href="https://www.instagram.com/dsfinn_design/" target="_blank" rel="noopener">Instagram</a>
+<a class="cell" href="Bio.dc.html" style="color: #ff4a1c; border-right: 0">Bio</a>
+</nav>
+</header>
+<main style="position: relative; flex: 1 1 auto; display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 32px; padding: 16px 0 0">
+<section style="flex: 0 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div data-plate style="display: flex; flex-direction: column; gap: 16px; padding: 22px 24px 26px">
+<span class="k">Reach me</span>
+<h1 style="margin: 0; font-weight: 600; font-size: clamp(26px, 3.4vw, 48px); line-height: 1; letter-spacing: -0.035em; overflow-wrap: anywhere"><a href="mailto:Dansfinn@gmail.com">Dansfinn@gmail.com</a></h1>
+<p style="margin: 8px 0 0; max-width: 400px; font-size: 15px; line-height: 1.4; color: #c9c9c3; text-align: left">Daniel S. Finn started in VR in 2015 and moved into motion design at Framestore, then went freelance in Houdini and 3D design. He learned leadership at Wieden + Kennedy and has since built systems and motion teams for Red Antler, Robinhood, Studyhall and now Sibling Rivalry.</p>
+</div>
+<div data-plate style="align-self: flex-start; padding: 18px 22px"><img src="/_blob/57e15c6c5aec24f79fdb47759606894e" alt="FINN wordmark" style="width: 200px; max-width: 100%; height: auto; display: block"></div>
+</section>
+<section data-plate style="flex: 0 1 340px; min-width: 0; display: flex; flex-direction: column; padding: 20px 24px 14px">
+<div style="display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid #fafaf7"><span class="k">Selected clients</span><span class="k">08</span></div>
+<div class="c"><span class="k">01</span>Robinhood</div>
+<div class="c"><span class="k">02</span>Google</div>
+<div class="c"><span class="k">03</span>HP</div>
+<div class="c"><span class="k">04</span>Verizon</div>
+<div class="c"><span class="k">05</span>Nike</div>
+<div class="c"><span class="k">06</span>Doordash</div>
+<div class="c"><span class="k">07</span>Allstate</div>
+<div class="c"><span class="k">08</span>Qualcomm</div>
+</section>
+</main>
+<div data-fx aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; overflow: hidden">
+<sc-for list="{{ fx }}" as="o" hint-placeholder-count="0">
+<span class="{{ o.cls }}" style="position: absolute; left: {{ o.l }}px; top: {{ o.t }}px; width: {{ o.w }}px; height: {{ o.h }}px; background-color: #0a0a0a; color: {{ o.col }}; font-size: {{ o.fs }}; font-weight: {{ o.fw }}; line-height: {{ o.h }}px; text-align: center; outline: 1px solid {{ o.line }}; outline-offset: -1px; letter-spacing: 0">{{ o.g }}<span class="fm" style="position: absolute; left: 0; top: 100%; font-size: 11px; font-weight: 400; line-height: 14px; color: #ff4a1c; white-space: nowrap">{{ o.lab }}</span></span>
+</sc-for>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+state = { fx: [] };
+// The site's roll-over scramble, live. Moving the pointer over any text turns the characters near it into wrong glyphs for a moment, some boxed, a few with a measure, then lets them settle.
+// The text itself is never touched: the wrong glyphs are drawn over it, so every word stays editable on the canvas.
+setRoot = (el) => { this.root = el; };
+componentDidMount() { this.startBg(); this.hot = new Map(); this.mq = window.matchMedia ? matchMedia('(prefers-reduced-motion: reduce)') : null; this.tm = setTimeout(() => this.intro(), 700); }
+componentWillUnmount() { cancelAnimationFrame(this.braf); clearTimeout(this.btm); cancelAnimationFrame(this.raf); clearTimeout(this.tm); }
+still() { return !!(this.mq && this.mq.matches); }
+heat(node, i, t0, life) { if (!/\S/.test(node.data[i] || ' ')) return; if (!node._fx) node._fx = Math.random().toString(36).slice(2); this.hot.set(node._fx + ':' + i, { node, i, t0, t1: t0 + life }); }
+intro() { if (this.still() || !this.root) return; const h = this.root.querySelector('h1'); if (!h) return; const w = document.createTreeWalker(h, NodeFilter.SHOW_TEXT), now = performance.now(); let n, k = 0;
+  while ((n = w.nextNode())) for (let i = 0; i < n.data.length; i++, k++) this.heat(n, i, now + k * 9, 190 + Math.random() * 260); this.run(); }
+move = (e) => { if (this.still() || !this.hot) return; let node, off; if (document.caretRangeFromPoint) { const r = document.caretRangeFromPoint(e.clientX, e.clientY); if (r) { node = r.startContainer; off = r.startOffset; } } else if (document.caretPositionFromPoint) { const p = document.caretPositionFromPoint(e.clientX, e.clientY); if (p) { node = p.offsetNode; off = p.offset; } }
+  if (!node || node.nodeType !== 3 || !node.parentElement || node.parentElement.closest('[data-noscramble],[data-picture-slot],[data-fx]')) return;
+  const len = node.data.length, i = Math.min(len - 1, off), r = document.createRange(); if (i < 0) return; r.setStart(node, i); r.setEnd(node, i + 1); const b = r.getBoundingClientRect();
+  if (Math.abs(e.clientX - (b.left + b.width / 2)) > b.height * 1.5 || Math.abs(e.clientY - (b.top + b.height / 2)) > b.height * .8) return;
+  const now = performance.now(); for (let q = Math.max(0, i - 4); q < Math.min(len, i + 5); q++) this.heat(node, q, now + Math.abs(q - i) * 22, 200 + Math.random() * 280); this.run(); };
+run() { if (this.raf) return; const step = () => { const now = performance.now(); if (now - (this.last || 0) > 62) { this.last = now; this.paint(now); } if (this.hot.size) this.raf = requestAnimationFrame(step); else { this.raf = 0; this.setState({ fx: [] }); } }; this.raf = requestAnimationFrame(step); }
+paint(now) { const root = this.root; if (!root) return; const rr = root.getBoundingClientRect(), sc = rr.width / root.offsetWidth || 1, fx = [], G = 'ABCDEFGHJKLMNPRSTUVXYZ0123456789#%&@$+=/<>';
+  for (const [k, h] of this.hot) { if (now > h.t1 || !h.node.isConnected || h.i >= h.node.data.length) { this.hot.delete(k); continue; } if (now < h.t0) continue;
+    const r = document.createRange(); r.setStart(h.node, h.i); r.setEnd(h.node, h.i + 1); const b = r.getBoundingClientRect(); if (!b.width) continue;
+    const cs = getComputedStyle(h.node.parentElement), hotc = Math.random() < .7, big = parseFloat(cs.fontSize) > 30;
+    fx.push({ l: (b.left - rr.left) / sc, t: (b.top - rr.top) / sc, w: b.width / sc, h: b.height / sc, g: G[Math.floor(Math.random() * G.length)], fs: cs.fontSize, fw: cs.fontWeight, cls: cs.fontFamily.indexOf('Mono') >= 0 ? 'fm' : 'fs',
+      col: hotc ? '#ff4a1c' : '#fafaf7', line: Math.random() < .36 ? (hotc ? '#ff4a1c' : '#fafaf7') : 'transparent', lab: big && Math.random() < .07 ? '\u0394x = ' + (8 + Math.floor(Math.random() * 16)) + 'px' : '' }); }
+  this.setState({ fx }); }
+// The forest from the film, behind the page, with the treatment still on it: blocks of the picture lifted and set down elsewhere, single columns dragged sideways, tiles of it turned into type or rules. It loops for as long as the page is open.
+setBg = (el) => { this.bg = el; };
+setVid = (el) => { this.vid = el; };
+setPic = (el) => { this.pic = el; };
+startBg() { const v = this.vid; if (v) { v.muted = true; v.loop = true; v.playsInline = true; if (!this.still()) { const p = v.play(); if (p && p.catch) p.catch(() => {}); } }
+  const loop = (now) => { if (!this.still()) this.braf = requestAnimationFrame(loop); if (now - (this.blast || 0) < 42) return; this.blast = now; this.drawBg(now / 1000); }; this.braf = requestAnimationFrame(loop); if (this.still()) this.btm = setTimeout(() => this.drawBg(3), 900); }
+lum(src, iw, ih) { const now = performance.now(); let g = this.lg; if (g && now - g.at < 120) return g; const cols = 120, rows = Math.max(8, Math.round(cols * ih / iw));
+  if (!g) { const cv = document.createElement('canvas'); cv.width = cols; cv.height = rows; g = this.lg = { cv, x: cv.getContext('2d', { willReadFrequently: true }), cols, rows, l: new Uint8Array(cols * rows), lo: 0, hi: 255, ok: false }; }
+  try { g.x.drawImage(src, 0, 0, cols, rows); const d = g.x.getImageData(0, 0, cols, rows).data, hist = new Uint16Array(256), n = g.l.length; for (let i = 0, k = 0; k < n; i += 4, k++) { const v = (d[i] * 54 + d[i + 1] * 183 + d[i + 2] * 19) >> 8; g.l[k] = v; hist[v]++; }
+    let acc = 0, lo = 0, hi = 255; for (let v = 0; v < 256; v++) { acc += hist[v]; if (acc < n * .03) lo = v; if (acc < n * .97) hi = v; } g.lo = lo; g.hi = Math.max(lo + 40, hi); g.ok = true; } catch (e) { g.ok = false; } g.at = now; return g; }
+drawBg(T) { const cv = this.bg; if (!cv || !cv.clientWidth) return; const v = this.vid, pic = this.pic, src = v && v.readyState >= 2 ? v : pic && pic.complete && pic.naturalWidth ? pic : null; if (!src) return;
+  const W = cv.clientWidth, H = cv.clientHeight, dpr = Math.min(1.5, window.devicePixelRatio || 1); if (cv.width !== Math.round(W * dpr) || cv.height !== Math.round(H * dpr)) { cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); }
+  const c = cv.getContext('2d'), iw = src.videoWidth || src.naturalWidth, ih = src.videoHeight || src.naturalHeight, k = Math.max(W / iw, H / ih) * (1.03 + .03 * Math.sin(T * .25)), dw = iw * k, dh = ih * k, ix = (W - dw) / 2, iy = (H - dh) / 2;
+  c.setTransform(dpr, 0, 0, dpr, 0, 0); c.drawImage(src, ix, iy, dw, dh);
+  const K = '#0a0a0a', P = '#fafaf7', A = '#ff4a1c', RAMP = ' `.-:;=+ivcuozaXZ0QB$@', hj = (x) => { const s = Math.sin(x * 127.1) * 43758.5453; return s - Math.floor(s); }, mix = (a, b, t) => a + (b - a) * t,
+    vn = (x, y) => { const xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi, u = xf * xf * (3 - 2 * xf), w = yf * yf * (3 - 2 * yf), h = (a, b) => hj(a * 12.9898 + b * 78.233); return mix(mix(h(xi, yi), h(xi + 1, yi), u), mix(h(xi, yi + 1), h(xi + 1, yi + 1), u), w); };
+  const cols = Math.max(20, Math.min(72, Math.round(W / 26))), cs = W / cols, rows = Math.ceil(H / cs), t12 = Math.floor(T * 12) / 12, t6 = Math.floor(T * 6) / 6, ep = Math.floor(T * 1.5), sx = iw / dw, seed = 5.76, a = .72 * (.72 + .28 * Math.sin(T * 1.9 + seed * 5)), thr = mix(.93, .66, a);
+  const lift = (X, Y, Wd, Hd, ox, oy, drag) => { const uw = drag ? Math.max(1, sx) : Wd * sx, vh = Hd * sx; c.drawImage(src, Math.max(0, Math.min(iw - uw, (X + ox - ix) * sx)), Math.max(0, Math.min(ih - vh, (Y + oy - iy) * sx)), uw, vh, X, Y, Wd + .6, Hd + .6); };
+  for (let j = 0; j < rows; j++) { const Y = j * cs, ny = j * .3 - t12 * .35 + seed * 4; let i = 0; while (i < cols) { const nx = i * .17 + t12 * 1.3 + seed * 9; if (vn(nx, ny) < thr) { i++; continue; } let i1 = i + 1; while (i1 < cols && vn(i1 * .17 + t12 * 1.3 + seed * 9, ny) >= thr) i1++;
+      const q = hj(Math.floor(nx + .5) * 3.1 + Math.floor(ny + .5) * 17.7 + seed), X = i * cs, Wd = (i1 - i) * cs; if (q < .46) lift(X, Y, Wd, cs, (hj(q * 91) - .5) * cs * 14, (hj(q * 37) - .5) * cs * 6, false); else if (q < .64) lift(X, Y, Wd, cs, 0, 0, true); else { c.fillStyle = q < .93 ? P : q < .975 ? A : K; c.fillRect(X, Y, Wd + .6, cs + .6); } i = i1; } }
+  const g = this.lum(src, iw, ih), bs = cs * 4, C = Math.ceil(cols / 4), Rw = Math.ceil(rows / 4), thr2 = mix(.97, .7, a), sweep = (((T * .21 + seed) % 1) + 1) % 1, gx = dw / g.cols, step = Math.max(1, Math.ceil(8.5 / gx)), cw = gx * step, ch = cw * 1.9, n = RAMP.length - 1, tk = Math.floor(T * 8);
+  const type = (X, Y, Wd, Hd, col, inv) => { const c0 = Math.ceil((X - ix) / cw - .001), c1 = Math.floor((X + Wd - ix) / cw + .001), r0 = Math.ceil((Y - iy) / ch - .001), r1 = Math.floor((Y + Hd - iy) / ch + .001); c.fillStyle = col; c.font = '600 ' + (cw / .6) + 'px "Geist Mono", ui-monospace, monospace'; c.textBaseline = 'alphabetic';
+    for (let r = r0; r < r1; r++) { const gy = Math.min(g.rows - 1, Math.max(0, Math.floor((r + .5) * step * 1.9))); let str = ''; for (let q = c0; q < c1; q++) { const gi = Math.min(g.cols - 1, Math.max(0, Math.floor((q + .5) * step))); let d = g.ok ? 1 - Math.min(1, Math.max(0, (g.l[gy * g.cols + gi] - g.lo) / (g.hi - g.lo))) : hj(q * 3.1 + r * 7.7); if (inv) d = 1 - d; d = d <= .06 ? 0 : Math.pow((d - .06) / .94, .85);
+        let z = Math.round(d * n); if (z > 0 && hj(q * 3.7 + r * 11.3 + tk * .77) < .1) z = Math.max(1, Math.min(n, z + (hj(q + r * 5 + tk) < .5 ? -2 : 2))); str += RAMP[z]; } if (str.trim()) c.fillText(str, ix + c0 * cw, iy + r * ch + ch * .78); } };
+  c.lineWidth = 1.3; for (let J = 0; J < Rw; J++) for (let I = 0; I < C; I++) { const dxs = (I + .5) / C - sweep * 1.4 + .2; if (vn(I * .42 - t6 * .6 + seed * 3, J * .42 + t6 * .2 + seed * 8) + .2 * Math.exp(-dxs * dxs / .012) < thr2) continue;
+    const X = I * bs, Y = J * bs, Wd = Math.min(bs, W - X), Hd = Math.min(bs, H - Y); if (Wd < bs * .4 || Hd < bs * .4) continue; const q = hj(I * 7.3 + J * 13.1 + seed * 2 + ep * .61), q2 = hj(q * 53.7);
+    if (q < .34 || (q >= .52 && q < .64)) { const inv = q >= .52; c.fillStyle = inv ? K : P; c.fillRect(X, Y, Wd, Hd); type(X, Y, Wd, Hd, inv ? P : K, inv); }
+    else if (q < .52) { c.fillStyle = P; c.fillRect(X, Y, Wd, Hd); c.fillStyle = A; const ph = (T * 1.2 + q2) % 1; for (let r2 = 0; r2 < 9; r2++) { const yy = Y + (r2 + ph) * Hd / 9; if (yy + Hd / 9 * .3 < Y + Hd) c.fillRect(X, yy, Wd, Hd / 9 * .3); } c.strokeStyle = A; c.strokeRect(X, Y, Wd, Hd); }
+    else if (q < .78) { lift(X, Y, Wd, Hd, (q2 - .5) * bs * 5, (hj(q2 * 9) - .5) * bs * 2.4, false); c.strokeStyle = K; c.strokeRect(X, Y, Wd, Hd); }
+    else { c.strokeStyle = q < .9 ? A : P; c.strokeRect(X, Y, Wd, Hd); } }
+  this.plates(c, cs, T, hj); }
+// The panels behind the words are built from the same cells as the treatment: solid black under the text, with an edge that steps in and out by whole cells and throws off the odd white, orange or outlined tile.
+plates(c, cs, T, hj) { const cv = this.bg, root = this.root; if (!cv || !root) return; const cb = cv.getBoundingClientRect(), sc = cb.width / cv.clientWidth || 1, K = '#0a0a0a', P = '#fafaf7', A = '#ff4a1c', still = this.still(), rs = [];
+  root.querySelectorAll('[data-plate]').forEach((el) => { const b = el.getBoundingClientRect(); if (!b.width) return; rs.push([Math.floor((b.left - cb.left) / sc / cs + .02), Math.floor((b.top - cb.top) / sc / cs + .02), Math.ceil((b.right - cb.left) / sc / cs - .02), Math.ceil((b.bottom - cb.top) / sc / cs - .02)]); });
+  c.lineWidth = 1.3; rs.forEach((r, n) => { const i0 = r[0], j0 = r[1], i1 = r[2], j1 = r[3];
+    for (let j = j0 - 2; j < j1 + 2; j++) for (let i = i0 - 2; i < i1 + 2; i++) { if (i >= i0 && i < i1 && j >= j0 && j < j1) continue;
+      const d = Math.max(i0 - i, i - i1 + 1, j0 - j, j - j1 + 1), id = Math.floor(i / 2) * 7.31 + Math.floor(j / 2) * 13.7 + n * 3.3, e = still ? 0 : Math.floor(T * .4 + hj(id)), q = hj(id * 1.7 + e * .61), X = i * cs, Y = j * cs;
+      if (q < (d === 1 ? .5 : .14)) { c.fillStyle = K; c.fillRect(X, Y, cs + .6, cs + .6); }
+      else if (d === 1 && q < .57) { c.fillStyle = q < .54 ? P : A; c.fillRect(X, Y, cs + .6, cs + .6); }
+      else if (q > .9) { c.strokeStyle = q > .95 ? A : P; c.strokeRect(X + .65, Y + .65, cs - 1.3, cs - 1.3); } } });
+  c.fillStyle = K; rs.forEach((r) => c.fillRect(r[0] * cs, r[1] * cs, (r[2] - r[0]) * cs + .6, (r[3] - r[1]) * cs + .6)); }
+renderVals() {
+return { fx: this.state.fx, setRoot: this.setRoot, move: this.move, setBg: this.setBg, setVid: this.setVid, setPic: this.setPic };
+}
+}
+</script>
+</body>
+</html>

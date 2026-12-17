@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Work</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0a0a0a}
+a{color:#fafaf7;text-decoration:none}a:hover{color:#ff4a1c}
+.fs{font-family:'Inter Tight',system-ui,sans-serif}.fm{font-family:'Inter Tight',system-ui,sans-serif}
+.cell{padding:10px 16px;white-space:nowrap}
+.row{display:grid;grid-template-columns:56px minmax(0,1.1fr) minmax(0,1.3fr) 64px 28px;align-items:center;column-gap:16px;min-height:44px;border-bottom:1px solid rgba(250,250,247,.22)}
+.row:hover .arrow{opacity:1}
+.wkh{display:flex;flex-direction:column;gap:14px}
+@media (min-width:900px){.wkh{position:absolute;right:16px;top:16px;align-items:flex-end;text-align:right;z-index:1}}
+.wi{position:absolute;height:44px;margin-top:-22px;display:flex;align-items:center;gap:16px;white-space:nowrap;transform-origin:0 50%}
+</style>
+</helmet>
+<div ref="{{ setRoot }}" onPointerMove="{{ move }}" style="position: relative; box-sizing: border-box; padding: 24px 32px 28px; display: flex; flex-direction: column; gap: 32px; background-color: #0a0a0a; color: #fafaf7; font-family: 'Inter Tight', system-ui, sans-serif">
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; font-family: 'Inter Tight', system-ui, sans-serif; font-size: 12px; letter-spacing: .02em; background-color: #0a0a0a">
+<div class="cell" style="display: flex; align-items: center"><img src="/_blob/57e15c6c5aec24f79fdb47759606894e" alt="FINN" style="height: 16px; width: auto; display: block"></div>
+
+
+
+
+<nav style="display: flex; flex-wrap: wrap">
+<a class="cell" href="Main.dc.html">Index</a>
+<a class="cell" href="Work.dc.html" style="color: #ff4a1c">Work</a>
+<a class="cell" href="https://www.instagram.com/dsfinn_design/" target="_blank" rel="noopener">Instagram</a>
+<a class="cell" href="Bio.dc.html" style="border-right: 0">Bio</a>
+</nav>
+</header>
+<main style="position: relative; display: flex; flex-direction: column; gap: 20px; padding: 8px 16px 0">
+<div class="wkh" style="opacity: {{ hd.o }}">
+<h1 style="margin: 0; font-weight: 500; font-size: 20px; line-height: 1.25; letter-spacing: -0.01em">Selected works<br>and case studies</h1>
+</div>
+<div data-noscramble ref="{{ setStage }}" onWheel="{{ wheel }}" onKeyDown="{{ key }}" style="position: relative; height: 720px; overflow: hidden">
+<span aria-hidden="true" style="position: absolute; left: {{ dot.x }}px; top: calc(50% + {{ dot.dy }}px); width: {{ dot.s }}px; height: {{ dot.s }}px; margin: {{ dot.m }}px 0 0 {{ dot.m }}px; border-radius: 50%; background-color: {{ dot.c }}"></span>
+<a class="wi" href="https://www.siblingrivalry.com/" target="_blank" rel="noopener" onFocus="{{ f0 }}" style="left: {{ hub.x }}px; top: 50%; transform: rotate({{ w0.a }}deg) translateX({{ w0.r }}px); opacity: {{ w0.o }}; pointer-events: {{ w0.pe }}"><span style="font-weight: 500; font-size: clamp(20px, 2.3vw, 32px); letter-spacing: -0.02em">Sibling Rivalry</span><span style="font-size: 14px; color: #c9c9c3; opacity: {{ w0.d }}">Motion Director, 2026 <span aria-hidden="true" style="color: #ff4a1c">&#8599;</span></span></a>
+<a class="wi" href="https://www.studyhall.design/" target="_blank" rel="noopener" onFocus="{{ f1 }}" style="left: {{ hub.x }}px; top: 50%; transform: rotate({{ w1.a }}deg) translateX({{ w1.r }}px); opacity: {{ w1.o }}; pointer-events: {{ w1.pe }}"><span style="font-weight: 500; font-size: clamp(20px, 2.3vw, 32px); letter-spacing: -0.02em">Studyhall</span><span style="font-size: 14px; color: #c9c9c3; opacity: {{ w1.d }}">Associate Creative Director, 2026 <span aria-hidden="true" style="color: #ff4a1c">&#8599;</span></span></a>
+<a class="wi" href="https://robinhood.com/us/en/" target="_blank" rel="noopener" onFocus="{{ f2 }}" style="left: {{ hub.x }}px; top: 50%; transform: rotate({{ w2.a }}deg) translateX({{ w2.r }}px); opacity: {{ w2.o }}; pointer-events: {{ w2.pe }}"><span style="font-weight: 500; font-size: clamp(20px, 2.3vw, 32px); letter-spacing: -0.02em">Robinhood</span><span style="font-size: 14px; color: #c9c9c3; opacity: {{ w2.d }}">Head of Motion, Marketing, 2025 <span aria-hidden="true" style="color: #ff4a1c">&#8599;</span></span></a>
+<a class="wi" href="https://www.redantler.com/work/ori" target="_blank" rel="noopener" onFocus="{{ f3 }}" style="left: {{ hub.x }}px; top: 50%; transform: rotate({{ w3.a }}deg) translateX({{ w3.r }}px); opacity: {{ w3.o }}; pointer-events: {{ w3.pe }}"><span style="font-weight: 500; font-size: clamp(20px, 2.3vw, 32px); letter-spacing: -0.02em">Ori</span><span style="font-size: 14px; color: #c9c9c3; opacity: {{ w3.d }}">Red Antler, 2024 <span aria-hidden="true" style="color: #ff4a1c">&#8599;</span></span></a>
+<a class="wi" href="https://www.redantler.com/work/fuku" target="_blank" rel="noopener" onFocus="{{ f4 }}" style="left: {{ hub.x }}px; top: 50%; transform: rotate({{ w4.a }}deg) translateX({{ w4.r }}px); opacity: {{ w4.o }}; pointer-events: {{ w4.pe }}"><span style="font-weight: 500; font-size: clamp(20px, 2.3vw, 32px); letter-spacing: -0.02em">Fuku</span><span style="font-size: 14px; color: #c9c9c3; opacity: {{ w4.d }}">Red Antler, 2024 <span aria-hidden="true" style="color: #ff4a1c">&#8599;</span></span></a>
+<a class="wi" href="https://www.youtube.com/watch?v=YPscsVR9V30" target="_blank" rel="noopener" onFocus="{{ f5 }}" style="left: {{ hub.x }}px; top: 50%; transform: rotate({{ w5.a }}deg) translateX({{ w5.r }}px); opacity: {{ w5.o }}; pointer-events: {{ w5.pe }}"><span style="font-weight: 500; font-size: clamp(20px, 2.3vw, 32px); letter-spacing: -0.02em">Doordash</span><span style="font-size: 14px; color: #c9c9c3; opacity: {{ w5.d }}">Wieden + Kennedy, 2024 <span aria-hidden="true" style="color: #ff4a1c">&#8599;</span></span></a>
+<a class="wi" href="Case-HP.dc.html" onFocus="{{ f6 }}" style="left: {{ hub.x }}px; top: 50%; transform: rotate({{ w6.a }}deg) translateX({{ w6.r }}px); opacity: {{ w6.o }}; pointer-events: {{ w6.pe }}"><span style="font-weight: 500; font-size: clamp(20px, 2.3vw, 32px); letter-spacing: -0.02em">HP</span><span style="font-size: 14px; color: #c9c9c3; opacity: {{ w6.d }}">Wieden + Kennedy, 2023 <span aria-hidden="true" style="color: #ff4a1c">&#8594;</span></span></a>
+<a class="wi" href="Case.dc.html" onFocus="{{ f7 }}" style="left: {{ hub.x }}px; top: 50%; transform: rotate({{ w7.a }}deg) translateX({{ w7.r }}px); opacity: {{ w7.o }}; pointer-events: {{ w7.pe }}"><span style="font-weight: 500; font-size: clamp(20px, 2.3vw, 32px); letter-spacing: -0.02em">HP Omen</span><span style="font-size: 14px; color: #c9c9c3; opacity: {{ w7.d }}">Wieden + Kennedy, 2023 <span aria-hidden="true" style="color: #ff4a1c">&#8594;</span></span></a>
+<a class="wi" href="Case-Allstate.dc.html" onFocus="{{ f8 }}" style="left: {{ hub.x }}px; top: 50%; transform: rotate({{ w8.a }}deg) translateX({{ w8.r }}px); opacity: {{ w8.o }}; pointer-events: {{ w8.pe }}"><span style="font-weight: 500; font-size: clamp(20px, 2.3vw, 32px); letter-spacing: -0.02em">Allstate</span><span style="font-size: 14px; color: #c9c9c3; opacity: {{ w8.d }}">Wieden + Kennedy, 2023 <span aria-hidden="true" style="color: #ff4a1c">&#8594;</span></span></a>
+<a class="wi" href="Case-Expedia.dc.html" onFocus="{{ f9 }}" style="left: {{ hub.x }}px; top: 50%; transform: rotate({{ w9.a }}deg) translateX({{ w9.r }}px); opacity: {{ w9.o }}; pointer-events: {{ w9.pe }}"><span style="font-weight: 500; font-size: clamp(20px, 2.3vw, 32px); letter-spacing: -0.02em">Expedia, One Key</span><span style="font-size: 14px; color: #c9c9c3; opacity: {{ w9.d }}">Wieden + Kennedy, 2023 <span aria-hidden="true" style="color: #ff4a1c">&#8594;</span></span></a>
+<a class="wi" href="Case-Nike.dc.html" onFocus="{{ f10 }}" style="left: {{ hub.x }}px; top: 50%; transform: rotate({{ w10.a }}deg) translateX({{ w10.r }}px); opacity: {{ w10.o }}; pointer-events: {{ w10.pe }}"><span style="font-weight: 500; font-size: clamp(20px, 2.3vw, 32px); letter-spacing: -0.02em">Nike</span><span style="font-size: 14px; color: #c9c9c3; opacity: {{ w10.d }}">Wieden + Kennedy, 2022 <span aria-hidden="true" style="color: #ff4a1c">&#8594;</span></span></a>
+<a class="wi" href="Case-Verizon.dc.html" onFocus="{{ f11 }}" style="left: {{ hub.x }}px; top: 50%; transform: rotate({{ w11.a }}deg) translateX({{ w11.r }}px); opacity: {{ w11.o }}; pointer-events: {{ w11.pe }}"><span style="font-weight: 500; font-size: clamp(20px, 2.3vw, 32px); letter-spacing: -0.02em">Verizon</span><span style="font-size: 14px; color: #c9c9c3; opacity: {{ w11.d }}">Psyop, 2019 <span aria-hidden="true" style="color: #ff4a1c">&#8594;</span></span></a>
+<a class="wi" href="https://vimeo.com/400961054" target="_blank" rel="noopener" onFocus="{{ f12 }}" style="left: {{ hub.x }}px; top: 50%; transform: rotate({{ w12.a }}deg) translateX({{ w12.r }}px); opacity: {{ w12.o }}; pointer-events: {{ w12.pe }}"><span style="font-weight: 500; font-size: clamp(20px, 2.3vw, 32px); letter-spacing: -0.02em">Verizon Fios</span><span style="font-size: 14px; color: #c9c9c3; opacity: {{ w12.d }}">Tendril, 2019 <span aria-hidden="true" style="color: #ff4a1c">&#8599;</span></span></a>
+<a class="wi" href="Case-Google.dc.html" onFocus="{{ f13 }}" style="left: {{ hub.x }}px; top: 50%; transform: rotate({{ w13.a }}deg) translateX({{ w13.r }}px); opacity: {{ w13.o }}; pointer-events: {{ w13.pe }}"><span style="font-weight: 500; font-size: clamp(20px, 2.3vw, 32px); letter-spacing: -0.02em">Google</span><span style="font-size: 14px; color: #c9c9c3; opacity: {{ w13.d }}">Framestore, 2019 <span aria-hidden="true" style="color: #ff4a1c">&#8594;</span></span></a>
+</div>
+</main>
+<div data-fx aria-hidden="true" style="position: absolute; inset: 0; z-index: 2; pointer-events: none; overflow: hidden">
+<sc-for list="{{ fx }}" as="o" hint-placeholder-count="0">
+<span class="{{ o.cls }}" style="position: absolute; left: {{ o.l }}px; top: {{ o.t }}px; width: {{ o.w }}px; height: {{ o.h }}px; background-color: #0a0a0a; color: {{ o.col }}; font-size: {{ o.fs }}; font-weight: {{ o.fw }}; line-height: {{ o.h }}px; text-align: center; outline: 1px solid {{ o.line }}; outline-offset: -1px; letter-spacing: 0">{{ o.g }}<span class="fm" style="position: absolute; left: 0; top: 100%; font-size: 11px; font-weight: 400; line-height: 14px; color: #ff4a1c; white-space: nowrap">{{ o.lab }}</span></span>
+</sc-for>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+state = { fx: [], wp: 0, en: 0 };
+// The site's roll-over scramble, live. Moving the pointer over any text turns the characters near it into wrong glyphs for a moment, some boxed, a few with a measure, then lets them settle.
+// The text itself is never touched: the wrong glyphs are drawn over it, so every word stays editable on the canvas.
+setRoot = (el) => { this.root = el; };
+componentDidMount() { this.hot = new Map(); this.mq = window.matchMedia ? matchMedia('(prefers-reduced-motion: reduce)') : null; this.tm = setTimeout(() => this.intro(), 700); this.rs(); window.addEventListener('resize', this.rs); this.arrive();
+  this.auto = setInterval(() => { if (!this.touched && !this.still() && document.visibilityState !== 'hidden') { this.target += 1; this.kick(); } }, 2400); }
+// The work list as a wheel. Every entry sits on a spoke of one large circle whose centre is far off to the left; the entry on the level spoke is the current one, pushed out to the right with its agency and year, the orange dot beside it.
+// The wheel turns one entry at a time: by itself until someone touches it, with the scroll wheel, with the arrow keys, or when an entry takes focus. Every entry is a link the whole time.
+target = 0;
+// Arriving. The point starts where the Index left it, white at the centre of the window, and travels left to its place beside the level spoke, turning orange and shrinking as it goes; the entries swing up into place one after another and the heading comes on.
+arrive() { if (this.still()) { this.setState({ en: 1 }); return; } const st = this.stage; if (st && st.clientWidth) { const b = st.getBoundingClientRect(), sc = b.width / st.clientWidth || 1; this.dx0 = (window.innerWidth / 2 - b.left) / sc; this.dy0 = (window.innerHeight / 2 - (b.top + b.height / 2)) / sc; }
+  const t0 = performance.now() + 120, tick = (now) => { const en = Math.max(0, Math.min(1, (now - t0) / 1300)); this.setState({ en }); if (en < 1) this.eraf = requestAnimationFrame(tick); }; this.eraf = requestAnimationFrame(tick); }
+setStage = (el) => { this.stage = el; };
+rs = () => { this.setState({ wp: this.state.wp }); };
+focus = Array.from({ length: 14 }, (_, i) => () => { let d = ((i - this.target) % 14 + 14) % 14; if (d > 7) d -= 14; this.target += d; this.touched = true; this.kick(); });
+wheel = (e) => { this.touched = true; this.acc = (this.acc || 0) + e.deltaY; if (Math.abs(this.acc) > 50) { this.target += Math.sign(this.acc); this.acc = 0; this.kick(); } };
+key = (e) => { const d = e.key === 'ArrowDown' || e.key === 'ArrowRight' ? 1 : e.key === 'ArrowUp' || e.key === 'ArrowLeft' ? -1 : 0; if (!d) return; e.preventDefault(); this.touched = true; this.target += d; this.kick(); };
+kick() { if (this.wraf) return; let last = performance.now(); const step = (now) => { const dt = Math.min(.05, (now - last) / 1000); last = now; let wp = this.state.wp; wp = this.still() ? this.target : wp + (this.target - wp) * (1 - Math.exp(-dt * 10));
+    if (Math.abs(this.target - wp) < .002) { wp = this.target; this.wraf = 0; } else this.wraf = requestAnimationFrame(step); this.setState({ wp }); }; this.wraf = requestAnimationFrame(step); }
+componentWillUnmount() { cancelAnimationFrame(this.raf); cancelAnimationFrame(this.wraf); cancelAnimationFrame(this.eraf); clearTimeout(this.tm); clearInterval(this.auto); window.removeEventListener('resize', this.rs); }
+still() { return !!(this.mq && this.mq.matches); }
+heat(node, i, t0, life) { if (!/\S/.test(node.data[i] || ' ')) return; if (!node._fx) node._fx = Math.random().toString(36).slice(2); this.hot.set(node._fx + ':' + i, { node, i, t0, t1: t0 + life }); }
+intro() { if (this.still() || !this.root) return; const h = this.root.querySelector('h1'); if (!h) return; const w = document.createTreeWalker(h, NodeFilter.SHOW_TEXT), now = performance.now(); let n, k = 0;
+  while ((n = w.nextNode())) for (let i = 0; i < n.data.length; i++, k++) this.heat(n, i, now + k * 9, 190 + Math.random() * 260); this.run(); }
+move = (e) => { if (this.still() || !this.hot) return; let node, off; if (document.caretRangeFromPoint) { const r = document.caretRangeFromPoint(e.clientX, e.clientY); if (r) { node = r.startContainer; off = r.startOffset; } } else if (document.caretPositionFromPoint) { const p = document.caretPositionFromPoint(e.clientX, e.clientY); if (p) { node = p.offsetNode; off = p.offset; } }
+  if (!node || node.nodeType !== 3 || !node.parentElement || node.parentElement.closest('[data-noscramble],[data-picture-slot],[data-fx]')) return;
+  const len = node.data.length, i = Math.min(len - 1, off), r = document.createRange(); if (i < 0) return; r.setStart(node, i); r.setEnd(node, i + 1); const b = r.getBoundingClientRect();
+  if (Math.abs(e.clientX - (b.left + b.width / 2)) > b.height * 1.5 || Math.abs(e.clientY - (b.top + b.height / 2)) > b.height * .8) return;
+  const now = performance.now(); for (let q = Math.max(0, i - 4); q < Math.min(len, i + 5); q++) this.heat(node, q, now + Math.abs(q - i) * 22, 200 + Math.random() * 280); this.run(); };
+run() { if (this.raf) return; const step = () => { const now = performance.now(); if (now - (this.last || 0) > 62) { this.last = now; this.paint(now); } if (this.hot.size) this.raf = requestAnimationFrame(step); else { this.raf = 0; this.setState({ fx: [] }); } }; this.raf = requestAnimationFrame(step); }
+paint(now) { const root = this.root; if (!root) return; const rr = root.getBoundingClientRect(), sc = rr.width / root.offsetWidth || 1, fx = [], G = 'ABCDEFGHJKLMNPRSTUVXYZ0123456789#%&@$+=/<>';
+  for (const [k, h] of this.hot) { if (now > h.t1 || !h.node.isConnected || h.i >= h.node.data.length) { this.hot.delete(k); continue; } if (now < h.t0) continue;
+    const r = document.createRange(); r.setStart(h.node, h.i); r.setEnd(h.node, h.i + 1); const b = r.getBoundingClientRect(); if (!b.width) continue;
+    const cs = getComputedStyle(h.node.parentElement), hotc = Math.random() < .7, big = parseFloat(cs.fontSize) > 30;
+    fx.push({ l: (b.left - rr.left) / sc, t: (b.top - rr.top) / sc, w: b.width / sc, h: b.height / sc, g: G[Math.floor(Math.random() * G.length)], fs: cs.fontSize, fw: cs.fontWeight, cls: cs.fontFamily.indexOf('Mono') >= 0 ? 'fm' : 'fs',
+      col: hotc ? '#ff4a1c' : '#fafaf7', line: Math.random() < .36 ? (hotc ? '#ff4a1c' : '#fafaf7') : 'transparent', lab: big && Math.random() < .07 ? '\u0394x = ' + (8 + Math.floor(Math.random() * 16)) + 'px' : '' }); }
+  this.setState({ fx }); }
+renderVals() {
+const W = (this.stage && this.stage.clientWidth) || 1376, R = 1100, bx = Math.max(24, Math.min(140, W * .1)), pop = Math.min(90, W * .09), pos = this.state.wp, N = 14;
+const out = { fx: this.state.fx, setRoot: this.setRoot, move: this.move, setStage: this.setStage, wheel: this.wheel, key: this.key, hub: { x: (bx - R).toFixed(1) } };
+const en = this.state.en, cl = (v) => Math.max(0, Math.min(1, v)), xo = (t) => t >= 1 ? 1 : 1 - Math.pow(2, -10 * t), dk = xo(cl(en / .62)), dx0 = this.dx0 === undefined ? W / 2 : this.dx0, dxe = Math.max(12, bx - 40), ds = 44 - 26 * dk, mix = (a, b) => Math.round(a + (b - a) * dk), popIn = xo(cl((en - .55) / .45));
+out.dot = { x: (dx0 + (dxe - dx0) * dk).toFixed(1), dy: ((this.dy0 || 0) * (1 - dk)).toFixed(1), s: ds.toFixed(1), m: (-ds / 2).toFixed(1), c: 'rgb(' + mix(250, 255) + ',' + mix(250, 74) + ',' + mix(247, 28) + ')' }; out.hd = { o: cl((en - .35) / .4).toFixed(2) };
+for (let i = 0; i < N; i++) { let off = ((i - pos) % N + N) % N; if (off > N / 2) off -= N; const n = Math.max(0, 1 - Math.abs(off)), e = n * n * (3 - 2 * n), edge = Math.max(0, Math.min(1, (6.6 - Math.abs(off)) / 1.1));
+  const ti = cl((en * 1.55 - .42 - Math.abs(off) * .06) / .5), te = xo(ti);
+  out['w' + i] = { a: (off * 2.4 + (1 - te) * 16).toFixed(2), r: (R + pop * e * popIn).toFixed(1), o: (edge * ti).toFixed(2), d: (e * cl((en - .72) / .28)).toFixed(2), pe: edge > .5 ? 'auto' : 'none' }; out['f' + i] = this.focus[i]; }
+return out;
+}
+}
+</script>
+</body>
+</html>
