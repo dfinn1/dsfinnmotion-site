@@ -19,7 +19,7 @@ a{color:#fafaf7;text-decoration:none}a:hover{color:#ff4a1c}
 .cell{padding:10px 16px;white-space:nowrap}
 </style>
 </helmet>
-<div ref="{{ setRoot }}" onPointerMove="{{ move }}" onPointerLeave="{{ away }}" style="position: relative; min-height: 100vh; box-sizing: border-box; padding: 24px 32px 28px; display: flex; flex-direction: column; gap: 32px; background-color: #0a0a0a; color: #fafaf7; font-family: 'Inter Tight', system-ui, sans-serif">
+<div ref="{{ setRoot }}" onPointerMove="{{ move }}" onPointerLeave="{{ away }}" onPointerDown="{{ poke }}" style="position: relative; min-height: 100vh; box-sizing: border-box; padding: 24px 32px 28px; display: flex; flex-direction: column; gap: 32px; background-color: #0a0a0a; color: #fafaf7; font-family: 'Inter Tight', system-ui, sans-serif">
 <header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; font-family: 'Inter Tight', system-ui, sans-serif; font-size: 12px; letter-spacing: .02em; background-color: #0a0a0a">
 <div class="cell" style="display: flex; align-items: center"><img src="/_blob/57e15c6c5aec24f79fdb47759606894e" alt="FINN" style="height: 16px; width: auto; display: block"></div>
 
@@ -43,27 +43,20 @@ a{color:#fafaf7;text-decoration:none}a:hover{color:#ff4a1c}
 </div>
 <h1 style="margin: 0; max-width: 520px; font-weight: 500; font-size: 20px; line-height: 1.25; letter-spacing: -0.01em; text-align: left; opacity: {{ tx.o }}; transform: translateX({{ tx.x }}px); transition: opacity .42s cubic-bezier(.7,0,.84,0), transform .46s cubic-bezier(.7,0,.84,0)">With more than a decade leading motion and design across countless platforms, help me transform digital experiences into something unforgettable.</h1>
 <div class="stage" ref="{{ setStage }}" style="pointer-events: none">
-<canvas ref="{{ setCv }}" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block"></canvas>
-<a href="Work.dc.html" aria-label="Selected work" onFocus="{{ wake }}" onClick="{{ leave }}" style="position: absolute; left: {{ hub.x }}px; top: {{ hub.y }}px; width: {{ hub.w }}px; height: {{ hub.h }}px; transform: translate(-50%, -50%); border-radius: 50%; pointer-events: auto; display: block"></a>
-<a href="https://robinhood.com/us/en/" target="_blank" rel="noopener" onFocus="{{ wake }}" style="position: absolute; left: {{ c0.x }}px; top: {{ c0.y }}px; width: 208px; margin: -62px 0 0 -104px; transform: scale({{ c0.s }}); opacity: {{ c0.o }}; pointer-events: {{ c0.pe }}; display: block; box-sizing: border-box; padding: 7px; background-color: #0a0a0a; border: 1px solid rgba(250,250,247,.5)">
-<video src="/_blob/4a6218271b19c824921a791b2c0fe4be" poster="/_blob/40957e0ea8224596e833ab964f9c05ff" preload="auto" aria-label="Robinhood trading tools on a monitor, film loop" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background-color: #1b1b1a"></video>
-<span class="fm" style="position: absolute; left: -12px; top: 14px; padding: 4px 8px; background-color: {{ c0.bg }}; color: #0a0a0a; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap">Robinhood</span>
-</a>
-<a href="Case-Verizon.dc.html" onFocus="{{ wake }}" style="position: absolute; left: {{ c1.x }}px; top: {{ c1.y }}px; width: 208px; margin: -62px 0 0 -104px; transform: scale({{ c1.s }}); opacity: {{ c1.o }}; pointer-events: {{ c1.pe }}; display: block; box-sizing: border-box; padding: 7px; background-color: #0a0a0a; border: 1px solid rgba(250,250,247,.5)">
-<video src="/_blob/a3653997bbe5ba73f3652d0c0ba24e3f" poster="/_blob/4524e5dd2132a19b6bb89c5718249188" preload="auto" aria-label="Verizon 5G Home, film loop" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background-color: #1b1b1a"></video>
-<span class="fm" style="position: absolute; left: -12px; top: 14px; padding: 4px 8px; background-color: {{ c1.bg }}; color: #0a0a0a; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap">Verizon</span>
-</a>
-<a href="Case-Nike.dc.html" onFocus="{{ wake }}" style="position: absolute; left: {{ c2.x }}px; top: {{ c2.y }}px; width: 208px; margin: -62px 0 0 -104px; transform: scale({{ c2.s }}); opacity: {{ c2.o }}; pointer-events: {{ c2.pe }}; display: block; box-sizing: border-box; padding: 7px; background-color: #0a0a0a; border: 1px solid rgba(250,250,247,.5)">
-<video src="/_blob/9979856abc85c5c687814387ca216394" poster="/_blob/42f1b4ea3a49d7d4395605ea20df9d73" preload="auto" aria-label="Nike World Cup: Forever, film loop" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background-color: #1b1b1a"></video>
-<span class="fm" style="position: absolute; left: -12px; top: 14px; padding: 4px 8px; background-color: {{ c2.bg }}; color: #0a0a0a; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap">Nike</span>
-</a>
-<a href="Case-HP.dc.html" onFocus="{{ wake }}" style="position: absolute; left: {{ c3.x }}px; top: {{ c3.y }}px; width: 208px; margin: -62px 0 0 -104px; transform: scale({{ c3.s }}); opacity: {{ c3.o }}; pointer-events: {{ c3.pe }}; display: block; box-sizing: border-box; padding: 7px; background-color: #0a0a0a; border: 1px solid rgba(250,250,247,.5)">
-<video src="/_blob/4da6e053e9f17d98ca21541ffee388dd" poster="/_blob/cc8b9ff6741474b094b2366f23a404ae" preload="auto" aria-label="HP Spectre with rings on screen, film loop" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; background-color: #1b1b1a"></video>
-<span class="fm" style="position: absolute; left: -12px; top: 14px; padding: 4px 8px; background-color: {{ c3.bg }}; color: #0a0a0a; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap">HP</span>
-</a>
-<sc-for list="{{ tags }}" as="g" hint-placeholder-count="0">
-<span class="fm" aria-hidden="true" style="position: absolute; left: {{ g.x }}px; top: {{ g.y }}px; transform: translate(-50%, -50%) scale({{ g.s }}); padding: 4px 8px; background-color: {{ g.bg }}; color: {{ g.fg }}; outline: 1px solid {{ g.ol }}; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap">{{ g.t }}</span>
-</sc-for>
+<canvas ref="{{ setCv }}" aria-hidden="true" style="position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; display: block"></canvas>
+<canvas ref="{{ setCf }}" aria-hidden="true" style="position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; display: block"></canvas>
+<a data-client="1" href="https://robinhood.com/us/en/" target="_blank" rel="noopener" onFocus="{{ wake }}" style="position: absolute; left: 0; top: 0; z-index: {{ n0.z }}; transform: translate({{ n0.x }}px, {{ n0.y }}px) translate(12px, -50%) scale({{ n0.s }}); transform-origin: 0 50%; pointer-events: {{ n0.pe }}; color: {{ n0.c }}; font-weight: 500; font-size: {{ n0.f }}px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap">Robinhood</a>
+<a data-client="1" href="Case-Verizon.dc.html" onFocus="{{ wake }}" style="position: absolute; left: 0; top: 0; z-index: {{ n1.z }}; transform: translate({{ n1.x }}px, {{ n1.y }}px) translate(12px, -50%) scale({{ n1.s }}); transform-origin: 0 50%; pointer-events: {{ n1.pe }}; color: {{ n1.c }}; font-weight: 500; font-size: {{ n1.f }}px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap">Verizon</a>
+<a data-client="1" href="Case-Nike.dc.html" onFocus="{{ wake }}" style="position: absolute; left: 0; top: 0; z-index: {{ n2.z }}; transform: translate({{ n2.x }}px, {{ n2.y }}px) translate(12px, -50%) scale({{ n2.s }}); transform-origin: 0 50%; pointer-events: {{ n2.pe }}; color: {{ n2.c }}; font-weight: 500; font-size: {{ n2.f }}px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap">Nike</a>
+<a data-client="1" href="Case-HP.dc.html" onFocus="{{ wake }}" style="position: absolute; left: 0; top: 0; z-index: {{ n3.z }}; transform: translate({{ n3.x }}px, {{ n3.y }}px) translate(12px, -50%) scale({{ n3.s }}); transform-origin: 0 50%; pointer-events: {{ n3.pe }}; color: {{ n3.c }}; font-weight: 500; font-size: {{ n3.f }}px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap">HP</a>
+<a data-client="1" href="Case-Google.dc.html" onFocus="{{ wake }}" style="position: absolute; left: 0; top: 0; z-index: {{ n4.z }}; transform: translate({{ n4.x }}px, {{ n4.y }}px) translate(12px, -50%) scale({{ n4.s }}); transform-origin: 0 50%; pointer-events: {{ n4.pe }}; color: {{ n4.c }}; font-weight: 500; font-size: {{ n4.f }}px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap">Google</a>
+<a data-client="1" href="Case-Expedia.dc.html" onFocus="{{ wake }}" style="position: absolute; left: 0; top: 0; z-index: {{ n5.z }}; transform: translate({{ n5.x }}px, {{ n5.y }}px) translate(12px, -50%) scale({{ n5.s }}); transform-origin: 0 50%; pointer-events: {{ n5.pe }}; color: {{ n5.c }}; font-weight: 500; font-size: {{ n5.f }}px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap">Expedia</a>
+<a data-client="1" href="Case-Allstate.dc.html" onFocus="{{ wake }}" style="position: absolute; left: 0; top: 0; z-index: {{ n6.z }}; transform: translate({{ n6.x }}px, {{ n6.y }}px) translate(12px, -50%) scale({{ n6.s }}); transform-origin: 0 50%; pointer-events: {{ n6.pe }}; color: {{ n6.c }}; font-weight: 500; font-size: {{ n6.f }}px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap">Allstate</a>
+<a data-client="1" href="https://www.youtube.com/watch?v=YPscsVR9V30" target="_blank" rel="noopener" onFocus="{{ wake }}" style="position: absolute; left: 0; top: 0; z-index: {{ n7.z }}; transform: translate({{ n7.x }}px, {{ n7.y }}px) translate(12px, -50%) scale({{ n7.s }}); transform-origin: 0 50%; pointer-events: {{ n7.pe }}; color: {{ n7.c }}; font-weight: 500; font-size: {{ n7.f }}px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap">Doordash</a>
+<a data-client="1" href="Work.dc.html" onFocus="{{ wake }}" style="position: absolute; left: 0; top: 0; z-index: {{ n8.z }}; transform: translate({{ n8.x }}px, {{ n8.y }}px) translate(12px, -50%) scale({{ n8.s }}); transform-origin: 0 50%; pointer-events: {{ n8.pe }}; color: {{ n8.c }}; font-weight: 500; font-size: {{ n8.f }}px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap">Qualcomm</a>
+<a data-client="1" href="https://www.redantler.com/work/ori" target="_blank" rel="noopener" onFocus="{{ wake }}" style="position: absolute; left: 0; top: 0; z-index: {{ n9.z }}; transform: translate({{ n9.x }}px, {{ n9.y }}px) translate(12px, -50%) scale({{ n9.s }}); transform-origin: 0 50%; pointer-events: {{ n9.pe }}; color: {{ n9.c }}; font-weight: 500; font-size: {{ n9.f }}px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap">Ori</a>
+<a data-client="1" href="https://www.redantler.com/work/fuku" target="_blank" rel="noopener" onFocus="{{ wake }}" style="position: absolute; left: 0; top: 0; z-index: {{ n10.z }}; transform: translate({{ n10.x }}px, {{ n10.y }}px) translate(12px, -50%) scale({{ n10.s }}); transform-origin: 0 50%; pointer-events: {{ n10.pe }}; color: {{ n10.c }}; font-weight: 500; font-size: {{ n10.f }}px; line-height: 1; letter-spacing: -0.02em; white-space: nowrap">Fuku</a>
+<a href="Work.dc.html" aria-label="Selected work" onFocus="{{ wake }}" onPointerEnter="{{ hubIn }}" onPointerLeave="{{ hubOut }}" onClick="{{ leave }}" style="position: absolute; z-index: 4; left: {{ hub.x }}px; top: {{ hub.y }}px; width: {{ hub.w }}px; height: {{ hub.w }}px; transform: translate(-50%, -50%); border-radius: 50%; pointer-events: auto; display: block"></a>
 </div>
 </main>
 <div data-fx aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; overflow: hidden">
@@ -79,10 +72,8 @@ state = { fx: [], ob: null, out: 0 };
 // The site's roll-over scramble, live. Moving the pointer over any text turns the characters near it into wrong glyphs for a moment, some boxed, a few with a measure, then lets them settle.
 // The text itself is never touched: the wrong glyphs are drawn over it, so every word stays editable on the canvas.
 setRoot = (el) => { this.root = el; };
-componentDidMount() { this.oraf = requestAnimationFrame(this.orbit); this.hot = new Map(); this.mq = window.matchMedia ? matchMedia('(prefers-reduced-motion: reduce)') : null; this.tm = setTimeout(() => this.intro(), 700); this.vt = setTimeout(this.films, 300); if (this.mq && this.mq.addEventListener) this.mq.addEventListener('change', this.films); }
-// The film loops on the cards: always muted, looping, and held on their first frame when motion is reduced.
-films = () => { if (!this.root) return; this.root.querySelectorAll('video').forEach((v) => { v.muted = true; v.loop = true; v.playsInline = true; if (this.still()) v.pause(); else { const p = v.play(); if (p && p.catch) p.catch(() => {}); } }); };
-componentWillUnmount() { cancelAnimationFrame(this.oraf); cancelAnimationFrame(this.raf); clearTimeout(this.tm); clearTimeout(this.vt); clearTimeout(this.lv); if (this.mq && this.mq.removeEventListener) this.mq.removeEventListener('change', this.films); }
+componentDidMount() { this.oraf = requestAnimationFrame(this.orbit); this.hot = new Map(); this.mq = window.matchMedia ? matchMedia('(prefers-reduced-motion: reduce)') : null; this.tm = setTimeout(() => this.intro(), 700); }
+componentWillUnmount() { cancelAnimationFrame(this.oraf); cancelAnimationFrame(this.raf); clearTimeout(this.tm); clearTimeout(this.sq); clearTimeout(this.lv); }
 still() { return !!(this.mq && this.mq.matches); }
 heat(node, i, t0, life) { if (!/\S/.test(node.data[i] || ' ')) return; if (!node._fx) node._fx = Math.random().toString(36).slice(2); this.hot.set(node._fx + ':' + i, { node, i, t0, t1: t0 + life }); }
 intro() { if (this.still() || !this.root) return; const h = this.root.querySelector('h1'); if (!h) return; const w = document.createTreeWalker(h, NodeFilter.SHOW_TEXT), now = performance.now(); let n, k = 0;
@@ -100,45 +91,87 @@ paint(now) { const root = this.root; if (!root) return; const rr = root.getBound
     fx.push({ l: (b.left - rr.left) / sc, t: (b.top - rr.top) / sc, w: b.width / sc, h: b.height / sc, g: G[Math.floor(Math.random() * G.length)], fs: cs.fontSize, fw: cs.fontWeight, cls: cs.fontFamily.indexOf('Mono') >= 0 ? 'fm' : 'fs',
       col: hotc ? '#ff4a1c' : '#fafaf7', line: Math.random() < .36 ? (hotc ? '#ff4a1c' : '#fafaf7') : 'transparent', lab: big && Math.random() < .07 ? '\u0394x = ' + (8 + Math.floor(Math.random() * 16)) + 'px' : '' }); }
   this.setState({ fx }); }
-// The orbit from the film, live. At rest it is one white point, dead centre of the page. Bring the pointer near and it bursts: square fragments thrown out to a ring, a band of blocks laid round it, four clients riding the ring as cards, the disciplines as tags.
-// It keeps turning while the pointer stays inside the ring and falls back into the point when it leaves. Until someone has come near it previews itself, six seconds open and three closed.
+// The burst from the film, live. At rest it is one white point, dead centre of the page. Bring the pointer near, or press anywhere, and it goes off: rays and a shock ring thrown out, a ring of blocks swung round from edge on, a cloud of square fragments, and every client flung into its own orbit round the point, some passing in front of the ring and some behind it.
+// The pointer steers it: the whole system leans toward it, circling the point drags the spin, fragments clear a path, and a client slows, grows and reaches for the pointer when it comes close. Every few seconds one client is thrown onto a new orbit. It falls back into the point when the pointer leaves. Until someone has come near it previews itself, six seconds open and three closed.
 setStage = (el) => { this.stage = el; };
 setCv = (el) => { this.cv = el; };
+setCf = (el) => { this.cf = el; };
 wake = () => { this.touched = true; this.near = true; };
-away = () => { this.near = false; };
+away = () => { this.near = false; this.pin = false; };
+hubIn = () => { this.hv = 1; };
+hubOut = () => { this.hv = 0; };
+hj(x) { const s = Math.sin(x * 127.1) * 43758.5453; return s - Math.floor(s); }
+pick(i, k) { return { r: .6 + .62 * this.hj(i * 5.7 + k * 13.1 + 1), inc: (this.hj(i * 2.9 + k * 7.7 + 4) - .5) * 2.3, nd: this.hj(i * 8.3 + k * 3.3 + 9) * 6.28318 }; }
+// a press anywhere that is not a link sets it off again
+poke = (e) => { if (this.leaving || this.still() || (e.target && e.target.closest && e.target.closest('a'))) return; this.aim(e); const t = performance.now() / 1000; this.touched = true; this.hold = t + 2.6; this.kick = t; this.burst = t; clearTimeout(this.sq); this.sq = setTimeout(() => this.scr(), 120); };
+// the roll-over scramble, run over one client's name or over all of them
+scr(j) { if (this.still() || !this.root) return; const els = this.root.querySelectorAll('[data-client]'), now = performance.now(); (j === undefined ? Array.from(els) : [els[j]]).forEach((el, q) => { const n = el && el.firstChild; if (!n || n.nodeType !== 3) return; for (let i = 0; i < n.data.length; i++) this.heat(n, i, now + q * 45 + i * 18, 220 + Math.random() * 260); }); this.run(); }
 geo() { const st = this.stage, W = st.clientWidth, H = st.clientHeight, wide = W > 820; let cx = W * .5, cy = H * .5;
   if (wide && this.root) { const rb = this.root.getBoundingClientRect(), sb = st.getBoundingClientRect(), sc = sb.width / W || 1; cx = (rb.left + rb.width / 2 - sb.left) / sc; cy = (rb.top + rb.height / 2 - sb.top) / sc; }
-  return { W, H, cx, cy, R: wide ? Math.min(W * .2, H * .31) : Math.min(W * .34, H * .3) }; }
-aim(e) { if (this.leaving) { this.near = false; return; } const st = this.stage; if (!st) return; const b = st.getBoundingClientRect(), sc = b.width / st.clientWidth || 1, g = this.geo(), x = (e.clientX - b.left) / sc, y = (e.clientY - b.top) / sc;
-  if (x >= 0 && y >= 0 && x <= g.W && y <= g.H) this.touched = true; this.near = Math.hypot(x - g.cx, (y - g.cy) / .8) < (this.near ? g.R * 1.8 : Math.max(90, g.R * .45)); }
-orbit = (now) => { this.oraf = requestAnimationFrame(this.orbit); const st = this.stage, cv = this.cv; if (!st || !cv || !st.clientWidth) return;
-  const t = now / 1000, dt = Math.min(.05, t - (this.ot || t)), still = this.still(); this.ot = t; if (this.t0 === undefined) this.t0 = t;
-  const want = still ? 1 : this.touched ? (this.near ? 1 : 0) : ((t - this.t0) % 9 < 6 ? 1 : 0); if (want && !this.was && (this.op || 0) < .35) this.burst = t; this.was = want;
+  return { W, H, cx, cy, wide, R: wide ? Math.min(W * .24, H * .38) : Math.min(W * .36, H * .3) }; }
+aim(e) { const st = this.stage; if (!st) return; if (this.leaving) { this.near = false; this.pin = false; return; } const b = st.getBoundingClientRect(), sc = b.width / st.clientWidth || 1, g = this.geo(), x = (e.clientX - b.left) / sc, y = (e.clientY - b.top) / sc, d = Math.hypot(x - g.cx, y - g.cy);
+  if (x >= 0 && y >= 0 && x <= g.W && y <= g.H) this.touched = true; this.near = d < (this.near ? g.R * 2.1 : Math.max(120, g.R * .8));
+  const an = Math.atan2(y - g.cy, x - g.cx); if (this.pin && this.near && d > 50 && this.pa !== undefined) { let da = an - this.pa; if (da > 3.14159) da -= 6.28318; if (da < -3.14159) da += 6.28318; this.sv = Math.max(-5, Math.min(5, (this.sv || 0) + da * 1.5)); }
+  this.pa = an; this.px = x; this.py = y; this.pin = true; }
+orbit = (now) => { this.oraf = requestAnimationFrame(this.orbit); const st = this.stage, cv = this.cv, cf = this.cf; if (!st || !cv || !cf || !st.clientWidth) return;
+  const t = now / 1000, dt = Math.min(.05, t - (this.ot || t)), still = this.still(), hj = this.hj, ez = (k) => 1 - Math.exp(-dt * k), cl = (v, a, b) => Math.max(a, Math.min(b, v)); this.ot = t; if (this.t0 === undefined) this.t0 = t;
+  const want = still ? 1 : this.touched ? (this.near || t < (this.hold || 0) ? 1 : 0) : ((t - this.t0) % 9 < 6 ? 1 : 0);
+  if (want && !this.was && (this.op || 0) < .35) { this.burst = t; clearTimeout(this.sq); this.sq = setTimeout(() => this.scr(), 260); } this.was = want;
   const o = this.op = still ? 1 : (this.op || 0) + (want - (this.op || 0)) * (1 - Math.exp(-dt * (want ? 5.2 : 7.5)));
-  const g = this.geo(), dpr = Math.min(2, window.devicePixelRatio || 1); if (cv.width !== Math.round(g.W * dpr) || cv.height !== Math.round(g.H * dpr)) { cv.width = Math.round(g.W * dpr); cv.height = Math.round(g.H * dpr); }
-  const c = cv.getContext('2d'), hj = (x) => { const s = Math.sin(x * 127.1) * 43758.5453; return s - Math.floor(s); }, spin = still ? .6 : .35 + t * .42, R = g.R * (o + .1 * Math.sin(Math.PI * o)), at = (th, k) => [g.cx + Math.cos(th) * R * k, g.cy + Math.sin(th) * R * k * .8];
-  c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, g.W, g.H);
-  if (o > .01) { const N = 130, z0 = Math.max(2.5, g.W / 420), bt = still ? 9 : t - (this.burst || -9), sg = (a, b) => Math.min(1, Math.max(0, (bt - a) / (b - a))), xo = (x, k) => (1 - Math.exp(-k * x)) / (1 - Math.exp(-k));
-    // as in the film's burst: the ring is seen edge on at first and swings round to the orbit's own plane, the band is laid round it block by block, it stays on and turns with the ring, and it is pulled back into the point with everything else. Nothing fades.
-    const turn = xo(sg(0, .85), 3.5), sq = .36 + .64 * turn, rot = -.95 * (1 - turn), cr = Math.cos(rot), sr = Math.sin(rot), sw = (th, k) => { const x = Math.cos(th) * R * k, y = Math.sin(th) * R * k * .8 * sq; return [g.cx + x * cr - y * sr, g.cy + x * sr + y * cr]; };
-    for (let i = 0; i < N; i++) { const h = hj(i * 1.7 + 3), h2 = hj(i * 5.1 + 1), p = sw((i + .8 * h) / N * 6.28318 + spin * (.8 + .4 * hj(i * 2.3)), (.9 + .2 * h2) * (hj(i * 9.7) < .12 ? 1.5 : 1)), z = z0 * (1 + 1.8 * h2 * h2 * h2), hc = hj(i * 3.3);
-      c.fillStyle = hc < .6 ? '#fafaf7' : hc < .82 ? 'rgba(250,250,247,.34)' : '#ff4a1c'; c.fillRect(p[0] - z / 2, p[1] - z / 2, z, z); }
-    const swp = sg(.06, .72), e = swp < .5 ? (1 - xo(1 - 2 * swp, 5)) / 2 : .5 + xo(2 * swp - 1, 5) / 2, gsz = Math.max(8, g.W / 120), bs = gsz * (.4 + .6 * Math.min(1, o * 1.15)), cols = ['#ff4a1c', '#ff4a1c', '#fafaf7', '#ff4a1c', 'rgba(250,250,247,.35)', '#fafaf7'];
-    for (let i = 0; i < 150 * e; i++) { const th = spin * .6 - i / 150 * 6.28318, wob = hj(Math.floor(i / 5) * 2.9); for (let b = 0; b < 3; b++) { const p = sw(th, .92 + b * .07 + .05 * wob); c.fillStyle = cols[Math.floor(hj(Math.floor(i / 6) * 7.7 + b * .13) * cols.length)]; c.fillRect(Math.round(p[0] / gsz) * gsz, Math.round(p[1] / gsz) * gsz, bs + .5, bs + .5); } } }
-  const tg = ['Direction', 'Design', 'Animation', 'Type', '3D'].map((name, j) => { const th = spin * .8 + j / 5 * 6.28318 + .3, a = at(th, 1), p = at(th, 1.36 + .08 * (j % 2)), s = Math.max(0, Math.min(1, o * 1.4 - .25 - j * .03)), m = j % 3;
-    if (s > .02) { c.strokeStyle = 'rgba(250,250,247,.5)'; c.lineWidth = 1; c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(p[0], p[1]); c.stroke(); c.fillStyle = '#ff4a1c'; c.fillRect(a[0] - 3, a[1] - 3, 6, 6); }
-    return { t: name, x: p[0].toFixed(1), y: p[1].toFixed(1), s: s.toFixed(3), bg: m === 0 ? '#fafaf7' : m === 1 ? '#ff4a1c' : '#0a0a0a', fg: m === 2 ? '#fafaf7' : '#0a0a0a', ol: m === 2 ? '#fafaf7' : 'transparent' }; });
-  const dr = 9 + 13 * (1 - o) + (o < .5 && !still ? 2.2 * Math.sin(t * 3.2) : 0); c.fillStyle = '#fafaf7'; c.beginPath(); c.arc(g.cx, g.cy, dr, 0, 6.2832); c.fill();
-  const gk = g.cx.toFixed(0) + ',' + g.cy.toFixed(0) + ',' + g.R.toFixed(0); if (o < .004 && this.flat && this.gk === gk) return; this.flat = o < .004; this.gk = gk;
-  const cs = {}; for (let j = 0; j < 4; j++) { const p = at(spin * .45 + j * 1.5708 + .5, 1), s = Math.max(0, Math.min(1, o * 1.3 - .12 - j * .035)); cs['c' + j] = { x: p[0].toFixed(1), y: p[1].toFixed(1), s: s.toFixed(3), o: Math.min(1, s * 3).toFixed(2), pe: s > .6 ? 'auto' : 'none', bg: j % 2 ? '#ff4a1c' : '#fafaf7' }; }
-  this.setState({ ob: Object.assign(cs, { tags: tg, hub: { x: g.cx.toFixed(1), y: g.cy.toFixed(1), w: Math.max(64, R * 1.7).toFixed(1), h: Math.max(64, R * 1.36).toFixed(1) } }) }); if (still) { cancelAnimationFrame(this.oraf); this.oraf = 0; } };
+  const g = this.geo(), dpr = Math.min(2, window.devicePixelRatio || 1), cw = Math.round(g.W * dpr), ch = Math.round(g.H * dpr); if (cv.width !== cw || cv.height !== ch) { cv.width = cf.width = cw; cv.height = cf.height = ch; }
+  const c = cv.getContext('2d'), f = cf.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, g.W, g.H); f.setTransform(dpr, 0, 0, dpr, 0, 0); f.clearRect(0, 0, g.W, g.H);
+  // the pointer: where it is, how far the system leans to it, how hard it is dragging the spin
+  const pin = !!this.pin && !still && !this.leaving, px = this.px || 0, py = this.py || 0;
+  this.mx = (this.mx || 0) + ((pin ? cl((px - g.cx) / (g.W / 2), -1, 1) : 0) - (this.mx || 0)) * ez(4); this.my = (this.my || 0) + ((pin ? cl((py - g.cy) / (g.H / 2), -1, 1) : 0) - (this.my || 0)) * ez(4);
+  this.sv = (this.sv || 0) * Math.exp(-dt * 2.4); this.sp = still ? .6 : (this.sp === undefined ? .35 : this.sp) + dt * (.42 + this.sv); const spin = this.sp;
+  const bt = still ? 9 : t - (this.burst === undefined ? -9 : this.burst), sg = (a, b) => cl((bt - a) / (b - a), 0, 1), xo = (x, k) => (1 - Math.exp(-k * x)) / (1 - Math.exp(-k)), turn = xo(sg(0, .85), 3.5), pop = still ? 0 : .26 * Math.exp(-Math.max(0, t - (this.kick === undefined ? -9 : this.kick)) * 4.5);
+  // the ring's plane: edge on at the burst, swung open to rest, then tipped and turned by the pointer; everything is placed in that space and seen in perspective
+  const R = g.R * (o + .1 * Math.sin(Math.PI * o)), F = g.R * 4, al = 1.07 + .42 * (1 - turn) - this.my * .32, be = this.mx * .5, ga = -.6 * (1 - turn) + this.mx * .08, ca = Math.cos(al), sa = Math.sin(al), cb = Math.cos(be), sb = Math.sin(be), cg = Math.cos(ga), sn = Math.sin(ga);
+  const P = (x, y, z) => { const y1 = y * ca - z * sa, z1 = y * sa + z * ca, x2 = x * cb + z1 * sb, z2 = z1 * cb - x * sb, s = F / (F - z2); return [g.cx + (x2 * cg - y1 * sn) * s, g.cy + (x2 * sn + y1 * cg) * s, z2, s]; };
+  if (o > .01) { const N = 170, z0 = Math.max(3, g.W / 360);
+    for (let i = 0; i < N; i++) { const h = hj(i * 1.7 + 3), h2 = hj(i * 5.1 + 1), th = (i + .8 * h) / N * 6.28318 + spin * (.8 + .4 * hj(i * 2.3)), k = R * (.86 + .3 * h2) * (hj(i * 9.7) < .14 ? 1.55 : 1) * (1 + pop * 1.6), y0 = Math.sin(th) * k, ic = (hj(i * 6.1 + 2) - .5) * .7, p = P(Math.cos(th) * k, y0 * Math.cos(ic), y0 * Math.sin(ic)), hc = hj(i * 3.3);
+      if (pin) { const dx = p[0] - px, dy = p[1] - py, d = Math.hypot(dx, dy) || 1; if (d < 130) { const u = (130 - d) / 130; p[0] += dx / d * u * u * 70; p[1] += dy / d * u * u * 70; } }
+      const z = z0 * (1 + 1.9 * h2 * h2 * h2) * p[3], q = p[2] < 0 ? c : f; q.fillStyle = hc < .6 ? '#fafaf7' : hc < .8 ? 'rgba(250,250,247,.34)' : '#ff4a1c'; q.fillRect(p[0] - z / 2, p[1] - z / 2, z, z); }
+    // the band, laid round block by block and kept on the page's pixel grid, and three broken arcs turning the other way inside it
+    const swp = sg(.06, .72), e = swp < .5 ? (1 - xo(1 - 2 * swp, 5)) / 2 : .5 + xo(2 * swp - 1, 5) / 2, gsz = Math.max(9, g.W / 104), bs = gsz * (.4 + .6 * Math.min(1, o * 1.15)), cols = ['#ff4a1c', '#ff4a1c', '#fafaf7', '#ff4a1c', 'rgba(250,250,247,.35)', '#fafaf7'];
+    for (let i = 0; i < 168 * e; i++) { const th = spin * .6 - i / 168 * 6.28318, wob = hj(Math.floor(i / 5) * 2.9); for (let b = 0; b < 4; b++) { const k = R * (.86 + b * .062 + .05 * wob) * (1 + pop), p = P(Math.cos(th) * k, Math.sin(th) * k, 0), q = p[2] < 0 ? c : f; q.fillStyle = cols[Math.floor(hj(Math.floor(i / 6) * 7.7 + b * .13) * cols.length)]; q.fillRect(Math.round(p[0] / gsz) * gsz, Math.round(p[1] / gsz) * gsz, bs + .5, bs + .5); } }
+    const g2 = gsz * .5, b2 = g2 * (.4 + .6 * Math.min(1, o * 1.15)); for (let a = 0; a < 3; a++) for (let i = 0; i < 28 * e; i++) { const th = -spin * .9 + a * 2.0944 + i * .03, k = R * .5 * (1 + pop), p = P(Math.cos(th) * k, Math.sin(th) * k, 0), q = p[2] < 0 ? c : f; q.fillStyle = a === 1 ? '#ff4a1c' : '#fafaf7'; q.fillRect(Math.round(p[0] / g2) * g2, Math.round(p[1] / g2) * g2, b2, b2); }
+    // the burst itself: rays thrown out along the ring's plane and a shock ring. They do not fade; the rays shorten to nothing and the ring thins to nothing.
+    if (bt < .9) { const rp = xo(sg(0, .6), 4), len = 1 - sg(.12, .78), lw = 7 * (1 - sg(0, .8));
+      for (let j = 0; j < 30; j++) { const h = hj(j * 4.1 + 2), th = j / 30 * 6.28318 + h * .2, r0 = g.R * (.25 + 1.75 * rp) * (.6 + .4 * h), r1 = r0 + g.R * .42 * len * (.4 + .6 * hj(j * 7.7)), a = P(Math.cos(th) * r0, Math.sin(th) * r0, 0), b = P(Math.cos(th) * r1, Math.sin(th) * r1, 0); if (len <= 0) break; f.strokeStyle = h < .3 ? '#ff4a1c' : '#fafaf7'; f.lineWidth = 1.5 + 3 * h; f.beginPath(); f.moveTo(a[0], a[1]); f.lineTo(b[0], b[1]); f.stroke(); }
+      if (lw > .2) { const sr = g.R * 2.1 * xo(sg(0, .8), 3.5); f.strokeStyle = '#fafaf7'; f.lineWidth = lw; f.beginPath(); for (let j = 0; j <= 72; j++) { const th = j / 72 * 6.28318, p = P(Math.cos(th) * sr, Math.sin(th) * sr, 0); if (j) f.lineTo(p[0], p[1]); else f.moveTo(p[0], p[1]); } f.stroke(); } } }
+  // the clients. Each rides its own tilted orbit; one at a time is thrown onto a new one.
+  const NN = 11; if (!this.nm) this.nm = Array.from({ length: NN }, (_, i) => Object.assign({ a: hj(i * 7.3 + 2) * 6.28318, w: (.16 + .2 * hj(i * 3.1 + 5)) * (hj(i * 1.9 + .7) < .36 ? -1 : 1), k: 0, ox: 0, oy: 0, hd: 0, sx: -999, sy: -999, lw: 60 }, this.pick(i, 0)));
+  if (!this.nl && this.root) { const els = this.root.querySelectorAll('[data-client]'); if (els.length) this.nl = Array.from(els).map((el) => (el.textContent || '').length); }
+  if (!still && want && o > .8 && t > (this.nx || 0)) { if (this.nx) { const j = Math.floor(Math.random() * NN), n = this.nm[j]; n.k++; n.tg = this.pick(j, n.k); this.scr(j); } this.nx = t + 1.6 + 1.4 * Math.random(); }
+  let tr = null; const h1 = this.h1 || (this.h1 = this.root && this.root.querySelector('h1')); if (h1 && g.wide) { const hb = h1.getBoundingClientRect(), sb2 = st.getBoundingClientRect(), sc = sb2.width / g.W || 1; tr = { r: (hb.right - sb2.left) / sc + 20, b: (hb.bottom - sb2.top) / sc + 18 }; }
+  const cs = {}, fk = g.wide ? 1 : .6, live = o > .004;
+  this.nm.forEach((n, i) => { const lw0 = n.lw, inside = pin && Math.abs(px - (n.sx + lw0 / 2)) < lw0 / 2 + 26 && Math.abs(py - n.sy) < 26; n.hd += ((inside ? 1 : 0) - n.hd) * ez(10);
+    if (n.tg) { n.r += (n.tg.r - n.r) * ez(2.2); n.inc += (n.tg.inc - n.inc) * ez(2.2); n.nd += (n.tg.nd - n.nd) * ez(2.2); }
+    if (!still) n.a += dt * n.w * 2.4 * (1 + (this.sv || 0) * .9) * (1 - .95 * n.hd);
+    const rr = R * n.r * (1 + pop), x0 = Math.cos(n.a) * rr, y0 = Math.sin(n.a) * rr, y1 = y0 * Math.cos(n.inc), z1 = y0 * Math.sin(n.inc), cn = Math.cos(n.nd), s2 = Math.sin(n.nd), p = P(x0 * cn - y1 * s2, x0 * s2 + y1 * cn, z1);
+    const ap = cl(o * 1.4 - .2 - i * .022, 0, 1), sc = p[3] * ap * (1 + .14 * n.hd), fs = [34, 26, 20][i % 3] * fk, lw = ((this.nl && this.nl[i]) || 6) * fs * .54 * sc + 12;
+    let tx = 0, ty = 0; if (n.hd > .01) { tx += cl((px - (p[0] + lw / 2)) * .18, -16, 16) * n.hd; ty += cl((py - p[1]) * .18, -12, 12) * n.hd; }
+    if (tr && p[0] + tx < tr.r && p[1] + ty - fs * sc * .6 < tr.b) { const dx = tr.r - (p[0] + tx), dy = tr.b - (p[1] + ty - fs * sc * .6); if (dx < dy) tx += dx; else ty += dy; }
+    tx = cl(p[0] + tx, 8, Math.max(8, g.W - lw - 8)) - p[0]; ty = cl(p[1] + ty, fs, Math.max(fs, g.H - fs)) - p[1];
+    if (still) { n.ox = tx; n.oy = ty; } else { n.ox += (tx - n.ox) * ez(8); n.oy += (ty - n.oy) * ez(8); }
+    const x = g.cx + (p[0] + n.ox - g.cx) * Math.min(1, o * 1.2), y = g.cy + (p[1] + n.oy - g.cy) * Math.min(1, o * 1.2); n.sx = x; n.sy = y; n.lw = lw;
+    if (ap > .02) { const q = p[2] < 0 ? c : f, m = cl(7 * sc, 3, 12); q.strokeStyle = 'rgba(250,250,247,.22)'; q.lineWidth = 1; q.beginPath(); q.moveTo(g.cx, g.cy); q.lineTo(x, y); q.stroke(); q.fillStyle = n.hd > .5 ? '#fafaf7' : '#ff4a1c'; q.fillRect(x - m / 2, y - m / 2, m, m); }
+    const L = Math.round(132 + 118 * cl((p[2] / (g.R * 1.3) + 1) / 2, 0, 1));
+    cs['n' + i] = { x: x.toFixed(1), y: y.toFixed(1), s: sc.toFixed(3), z: n.hd > .5 ? 5 : p[2] < 0 ? 1 : 3, c: n.hd > .5 ? '#ff4a1c' : 'rgb(' + L + ',' + L + ',' + (L - 3) + ')', pe: ap > .6 ? 'auto' : 'none', f: fs.toFixed(1) }; });
+  // the point itself, which leans a little toward the pointer and swells with an orange ring when it is about to be pressed
+  this.hk = (this.hk || 0) + ((this.hv && !still ? 1 : 0) - (this.hk || 0)) * ez(10); this.dx = (this.dx || 0) + ((pin ? cl((px - g.cx) * .06, -9, 9) : 0) - (this.dx || 0)) * ez(6); this.dy = (this.dy || 0) + ((pin ? cl((py - g.cy) * .06, -9, 9) : 0) - (this.dy || 0)) * ez(6);
+  const dr = 10 + 14 * (1 - o) + (o < .5 && !still ? 2.2 * Math.sin(t * 3.2) : 0) + 5 * this.hk; f.fillStyle = '#fafaf7'; f.beginPath(); f.arc(g.cx + this.dx, g.cy + this.dy, dr, 0, 6.2832); f.fill();
+  if (this.hk > .02) { f.strokeStyle = '#ff4a1c'; f.lineWidth = 2; f.beginPath(); f.arc(g.cx + this.dx, g.cy + this.dy, dr + 3 + 7 * this.hk, 0, 6.2832); f.stroke(); }
+  const gk = g.cx.toFixed(0) + ',' + g.cy.toFixed(0) + ',' + g.R.toFixed(0); if (!live && this.flat && this.gk === gk) return; this.flat = !live; this.gk = gk;
+  this.setState({ ob: Object.assign(cs, { hub: { x: g.cx.toFixed(1), y: g.cy.toFixed(1), w: Math.max(72, g.R * .42).toFixed(1) } }) }); if (still) { cancelAnimationFrame(this.oraf); this.oraf = 0; } };
 // Leaving for Work. The words scramble and slide out, the orbit falls back into its point, and only then does the link go through; the Work page picks the point up at the centre and carries it left.
 // With motion reduced the link goes straight through.
-leave = (e) => { if (this.leaving === 2 || this.still()) return; e.preventDefault(); if (this.leaving) return; const a = e.currentTarget || (e.target && e.target.closest && e.target.closest('a')); this.leaving = 1; this.touched = true; this.near = false; this.intro(); this.setState({ out: 1 });
+leave = (e) => { if (this.leaving === 2 || this.still()) return; e.preventDefault(); if (this.leaving) return; const a = e.currentTarget || (e.target && e.target.closest && e.target.closest('a')); this.leaving = 1; this.touched = true; this.near = false; this.pin = false; this.hold = 0; this.hv = 0; this.intro(); this.setState({ out: 1 });
   this.lv = setTimeout(() => { this.leaving = 2; if (a && a.click) a.click(); this.lv = setTimeout(() => { this.leaving = 0; this.setState({ out: 0 }); }, 700); }, 520); };
 renderVals() {
-const z = { x: 0, y: 0, s: 0, o: 0, pe: 'none', bg: '#fafaf7' }, ob = this.state.ob || { c0: z, c1: z, c2: z, c3: z, c4: z, c5: z, tags: [], hub: { x: 0, y: 0, w: 0, h: 0 } };
-return Object.assign({ leave: this.leave, tx: this.state.out ? { o: 0, x: -28 } : { o: 1, x: 0 }, fx: this.state.fx, setRoot: this.setRoot, move: this.move, away: this.away, wake: this.wake, setStage: this.setStage, setCv: this.setCv }, ob);
+const ob = Object.assign({ hub: { x: 0, y: 0, w: 0 } }, this.state.ob); for (let i = 0; i < 11; i++) if (!ob['n' + i]) ob['n' + i] = { x: 0, y: 0, s: 0, z: 1, c: '#fafaf7', pe: 'none', f: 24 };
+return Object.assign({ leave: this.leave, tx: this.state.out ? { o: 0, x: -28 } : { o: 1, x: 0 }, fx: this.state.fx, setRoot: this.setRoot, move: this.move, away: this.away, poke: this.poke, wake: this.wake, hubIn: this.hubIn, hubOut: this.hubOut, setStage: this.setStage, setCv: this.setCv, setCf: this.setCf }, ob);
 }
 }
 </script>
